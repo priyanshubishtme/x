@@ -5,6 +5,10 @@ demo of the product itself: a candidate challenge with an in-browser editor,
 tests that really run, a scripted pair assistant, and the candidate report,
 question library and assessment builder a hiring team would use.
 
+**Where to start**
+
+Explore the hiring product page at mobile and desktop widths. This repository presents the marketing experience. Review the implementation notes before connecting any real applicant data.
+
 ```sh
 bun install
 bun run dev        # http://localhost:5326 (Vite + the Worker in workerd)
@@ -66,3 +70,7 @@ A body that is not a JSON object gets 400.
 ## Deploy with Freebuff Sites
 
 `deploy.json` already points at the build output. After `bun run build`, deploy it with the `sites_deploy` tool from this directory.
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
